@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241155629205",
+    "project_id": "fir-auth-ones",
+    "storage_bucket": "fir-auth-ones.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241155629205:android:3ee19d11eb43043b123b9c",
+        "android_client_info": {
+          "package_name": "com.example.f_auth_phone_one"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR6e-Y-F9rW2lWmsU3jXmlFWXunyO5-bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
